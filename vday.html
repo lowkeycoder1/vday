@@ -4,7 +4,7 @@
     <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>Mom we love you</title>
+    <title>Hi I love you</title>
     <link rel="stylesheet" href="style.css">
     
     <!-- Fonts -->
@@ -114,14 +114,14 @@
 
         #yes {
         left: 12%;
-        background: linear-gradient(135deg, #ff4d6d, #ff758f);
+        background: linear-gradient(135deg, #9d12d4, #ec5aff);
         color: #fff;
         box-shadow: 0 15px 35px rgba(255,77,109,0.55);
         }
 
         #yes:hover {
         transform: translateY(-3px);
-        box-shadow: 0 20px 40px rgba(255,77,109,0.7);
+        box-shadow: 0 20px 40px rgba(249, 73, 255, 0.7);
         }
 
         #no {
@@ -172,7 +172,7 @@
 
     <div class="card">
         <div class="emoji">🐱❤️</div>
-        <h2>Bunny,<br>will you be my Valentine?</h2>
+        <h2>Wifeyy,<br>Will you be my Valentine?</h2>
 
         <div class="buttons">
         <button id="yes">Yes 💖</button>
@@ -202,9 +202,11 @@
 
         const maxX = cardRect.width - btnRect.width - 10;
         const maxY = cardRect.height - btnRect.height - 10;
+        const maxz = cardRect.width - btnRect.width - 10;
 
         noBtn.style.left = Math.random() * maxX + "px";
         noBtn.style.top = Math.random() * maxY + "px";
+        noBtn.style.right = Math.random() * maxz + "px";
         });
 
         yesBtn.addEventListener("click", () => {
@@ -217,14 +219,14 @@
         });
 
         setTimeout(() => {
-            alert("Hehehe I knew you would say yess <3");
+            alert("Yieeee syempre ako nato eh HAHAHA I love you  <3");
         }, 500);
         });
 
         function createHeart() {
         const heart = document.createElement("div");
         heart.className = "heart";
-        heart.innerHTML = Math.random() > 0.5 ? "❤️" : "💗";
+        heart.innerHTML = Math.random() > 0.5 ? "💜" : "💚  ";
         heart.style.left = Math.random() * 100 + "vw";
         heart.style.fontSize = Math.random() * 22 + 14 + "px";
         heart.style.animationDuration = Math.random() * 3 + 4 + "s";
